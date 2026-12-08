@@ -152,6 +152,35 @@ export const experiences = [
 
 export const projects = [
   {
+    id: "depi-ecommerce-platform",
+    title: "E-Commerce Data Platform",
+    company: "DEPI Graduation Project",
+    featured: true,
+    tag: "DEPI Data Engineering",
+    subtitle: "End-to-End Multi-Source ELT Pipeline, Warehouse & Price Intelligence",
+    description: "DEPI Data Engineering Graduation Project: end-to-end ELT data platform integrating 5 e-commerce sources (Olist, Books to Scrape, DummyJSON, B.TECH, Jumia) into a PostgreSQL data warehouse, orchestrated by Apache Airflow with 16 automated data-quality checks, AI price intelligence, and Power BI dashboards.",
+    architecture: "Automated ELT pipeline orchestrated by Apache Airflow DAG (depi_pipeline: extract / load → transform_all → price_matching → price_intelligence → quality_checks) running via Docker Compose. Raw data from CSV files, REST APIs, and web catalogs is persisted in PostgreSQL (dwh) before transformation, feeding TF-IDF + brand/model/variant matching, Isolation Forest anomaly detection, and Power BI reporting.",
+    tags: ["Python", "Pandas", "PostgreSQL", "Apache Airflow", "Docker", "scikit-learn", "Power BI", "ELT"],
+    highlights: [
+      "Integrated 5 e-commerce sources (Olist, Books to Scrape, DummyJSON, B.TECH, Jumia) into a single PostgreSQL data warehouse",
+      "Orchestrated automated ELT workflows with Apache Airflow DAG (depi_pipeline) and containerized local deployment via Docker Compose",
+      "Implemented 16 automated data-quality checks (sources, titles, duplicates, prices, currency, freshness) plus unit tests",
+      "Built AI Price Intelligence using TF-IDF + brand/model/variant matching (11/11 pairs matched), discount auditing, and Isolation Forest anomaly detection",
+      "Connected Power BI executive dashboard directly to warehouse analytics and price-intelligence results"
+    ],
+    visualizations: [
+      {
+        title: "E-Commerce Data Platform Architecture & Outcomes",
+        type: "DEPI Graduation Project",
+        image: "/depi/ecommerce-data-platform.jpg",
+        caption: "Multi-source ELT pipeline, PostgreSQL warehouse, Airflow DAG orchestration, Price Intelligence (AI), 16 quality checks, and Power BI dashboard"
+      }
+    ],
+    demoLink: "https://github.com/mostafaamagdyy927-wq/ecommerce-data-platform",
+    codeLink: "https://github.com/mostafaamagdyy927-wq/ecommerce-data-platform",
+    metrics: "DEPI Graduation Project · 5 Sources & 16 Checks"
+  },
+  {
     id: "auspify-netflix-analysis",
     title: "Netflix Content & Trend Data Analysis",
     company: "Auspify Tech",
